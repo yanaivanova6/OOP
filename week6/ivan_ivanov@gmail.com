@@ -1,0 +1,1 @@
+To: Ivan , 2MI0500890: Have a nice day!To: Ivan , 2MI0500890: Exam tomorrowTo: Ivan , 2MI0500890: Have a nice day!To: Ivan , 2MI0500890: Exam tomorrow
