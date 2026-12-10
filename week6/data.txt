@@ -1,0 +1,41 @@
+10, 20, 30
+void add(const Account& acc) {
+        if (size == capacity) resize();
+        accounts[size++] = acc.clone();
+    }
+
+    void remove(const char* id) {
+        for (int i = 0; i < size; ++i) {
+            if (*accounts[i] == id) {
+                delete accounts[i];
+                // Преместваме последния елемент на мястото на изтрития
+                accounts[i] = accounts[size - 1];
+                size--;
+                return;
+            }
+        }
+    }
+
+    void deposit_to(const char* id, double amount) {
+        for (int i = 0; i < size; ++i) {
+            if (*accounts[i] == id) accounts[i]->deposit(amount);
+        }
+    }
+
+    void withdraw_from(const char* id, double amount) {
+        for (int i = 0; i < size; ++i) {
+            if (*accounts[i] == id) accounts[i]->withdraw(amount);
+        }
+    }
+
+    void add_interest() {
+        for (int i = 0; i < size; ++i) accounts[i]->add_interest();
+    }
+
+    friend std::ostream& operator<<(std::ostream& os, const Bank& b) {
+        for (int i = 0; i < b.size; ++i) {
+            b.accounts[i]->print(os);
+            os << "\n";
+        }
+        return os;
+    }

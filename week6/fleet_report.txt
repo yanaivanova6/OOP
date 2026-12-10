@@ -1,0 +1,4 @@
+Reg. Num: CB1234ABBrand: BMWBaseTax: 150Horsepower: 184Total Tax: 186.8
+Reg. Num: PB5678KHBrand: VolvoBaseTax: 500Playload: 10.5Total Tax: 1025
+Reg. Num: CA0001PPBrand: MercedesBaseTax: 300Number of seats: 25Total Tax: 300
+Reg. Num: TX8888XXBrand: IsuzuBaseTax: 200Number of seats: 15Total Tax: 180
